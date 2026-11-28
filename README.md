@@ -29,7 +29,7 @@ Coaches, creators and agencies who post, get comments, and see nothing sell.
 
 ## Next
 
-- More free trainings, including "The One DM Ready to Buy": https://ekaistone.com/training
+- More free trainings, including "Stop Losing Buyers in Your DMs": https://ekaistone.com/training
 - Want an agent that answers comments and DMs in your voice: https://ekaistone.com/ig-sales-agent
 - Want to go through your flow with me: https://ekaistone.com/strategy-session
 
