@@ -75,7 +75,7 @@ Comments aren't sales because a comment has nowhere to go. Give every reel one w
 ## 3 ways forward
 
 - **Do it yourself:** when the flow works, your DMs fill up. Read the free guide "The One DM Ready to Buy" next: https://ekaistone.com/training
-- **With me:** a Strategy Call, $750, 60 minutes going through your flow stop by stop: https://ekaistone.com/strategy-session
+- **With me:** a Strategy Session, $750, 60 minutes going through your flow stop by stop: https://ekaistone.com/strategy-session
 - **Done for you:** the Instagram Sales Agent, from $1,499. It answers comments and DMs in your voice, qualifies and books: https://ekaistone.com/ig-sales-agent
 
 Free to use. (c) Jupiter Revenue Systems. Don't resell.
